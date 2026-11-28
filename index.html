@@ -93,9 +93,10 @@ section.alt{background:var(--bg-alt)}
 /* way */
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;align-items:end}
 .hero-side{border-left:1px solid var(--rule);padding-left:40px;padding-bottom:6px}
-.hero .mmm{display:flex;flex-direction:column;gap:.08em;font-family:var(--serif);font-size:clamp(40px,4.6vw,64px);font-weight:300;letter-spacing:-.03em;line-height:1;color:var(--ink)}
-.hero .promise{margin-top:24px;font-size:16px;color:var(--ink-soft);max-width:340px}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-side{border-left:none;border-top:1px solid var(--rule);padding:32px 0 0}.hero .mmm{flex-direction:row;flex-wrap:wrap;gap:.25em .4em}}
+.hero .mmm{display:flex;flex-direction:column;gap:22px}
+.hero .mmm dt{font-family:var(--serif);font-size:clamp(40px,4.6vw,64px);font-weight:300;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.hero .mmm dd{margin-top:6px;font-size:15px;line-height:1.4;color:var(--ink-soft)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-side{border-left:none;border-top:1px solid var(--rule);padding:32px 0 0}.hero .mmm{gap:18px}}
 .mmm em{font-style:normal;color:var(--accent)}
 .principles{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--rule)}
 .principle{padding:36px 40px 40px 0;border-bottom:1px solid var(--rule)}
@@ -187,8 +188,11 @@ footer .big em{font-style:normal;color:var(--accent)}
           <a class="cta" href="mailto:move@mindgeer.com">move@mindgeer.com <span aria-hidden="true">→</span></a>
         </div>
         <aside class="hero-side">
-          <p class="mmm" aria-label="Mind. Move. Matter."><span><em>Mind.</em></span><span>Move.</span><span>Matter.</span></p>
-          <p class="promise">The promise behind our name: strategic thinking that guides the work, the agility to make it happen, and communication that creates impact for our clients.</p>
+          <dl class="mmm">
+            <div><dt><em>Mind.</em></dt><dd>Strategic thinking that guides the work.</dd></div>
+            <div><dt>Move.</dt><dd>The agility to make it happen.</dd></div>
+            <div><dt>Matter.</dt><dd>Communication that creates impact.</dd></div>
+          </dl>
         </aside>
       </div>
     </div>
@@ -264,7 +268,7 @@ footer .big em{font-style:normal;color:var(--accent)}
         <li><img src="logos/europa-pont.png" alt="Európa Pont" style="--h:38px" loading="lazy"></li>
         <li><img src="logos/european-commission.png" alt="European Commission" style="--h:78px" loading="lazy"></li>
         <li><img src="logos/mogotel.png" alt="Mogotel Hotel Group" style="--h:50px" loading="lazy"></li>
-        <li><img src="logos/mta.png" alt="Hungarian Academy of Sciences (MTA)" style="--h:80px" loading="lazy"></li>
+        <li><img src="logos/mta.png" alt="Hungarian Academy of Sciences (MTA)" style="--h:36px" loading="lazy"></li>
         <li><img src="logos/wsf.png" alt="World Science Forum Budapest" style="--h:26px" loading="lazy"></li>
         <li><img src="logos/cambridge-econometrics.png" alt="Cambridge Econometrics" style="--h:34px" loading="lazy"></li>
         <li><img src="logos/dyson.png" alt="Dyson" style="--h:44px" loading="lazy"></li>
